@@ -14,7 +14,7 @@
     <Company>Silhouettec Solutions Private Limited</Company>
     <Copyright>Copyright (c) Silhouettec Solutions Private Limited</Copyright>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
-    <PackageProjectUrl>https://github.com/websitescreenshotworld/websitescreenshotworld-dotnet</PackageProjectUrl>
+    <PackageProjectUrl>https://www.websitescreenshotworld.com/api-documentation/client-libraries</PackageProjectUrl>
     <RepositoryUrl>https://github.com/websitescreenshotworld/websitescreenshotworld-dotnet</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageReadmeFile>README.md</PackageReadmeFile>
