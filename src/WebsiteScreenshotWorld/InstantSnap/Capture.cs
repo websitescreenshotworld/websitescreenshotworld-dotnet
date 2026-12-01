@@ -66,6 +66,18 @@ public sealed class Capture
     [JsonPropertyName("final_url")]
     public string? FinalUrl { get; init; }
 
+    /// <summary>The page's title, as the browser had it once the page had loaded; null when it has none.</summary>
+    /// <remarks>Sent from API 1.6.0.</remarks>
+    [JsonPropertyName("page_title")]
+    public string? PageTitle { get; init; }
+
+    /// <summary>
+    /// The page's description meta tag, or its og:description when it has no other; null when it has neither.
+    /// </summary>
+    /// <remarks>Sent from API 1.6.0.</remarks>
+    [JsonPropertyName("page_description")]
+    public string? PageDescription { get; init; }
+
     /// <summary>The file's SHA-256 digest as lowercase hex.</summary>
     [JsonPropertyName("media_sha256")]
     public string? MediaSha256 { get; init; }
